@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Zaeem icon">
+  <rect width="64" height="64" rx="14" fill="#14110E"/>
+  <path d="M 14 34 A 18 18 0 0 1 50 34 L 50 52 L 14 52 Z" fill="none" stroke="#C9A84C" stroke-width="2.5"/>
+  <path d="M 23 26 H 41 L 24 44 H 41" fill="none" stroke="#F6F1E7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="18" r="2.2" fill="#B23A1F"/>
+</svg>

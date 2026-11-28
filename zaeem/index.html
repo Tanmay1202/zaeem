@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zaeem — Nine signature dishes, Malabar kitchen &amp; grill</title>
+    <meta
+      name="description"
+      content="Zaeem — Malabar kitchen & grill. Nine signature dishes ordered fresh on WhatsApp."
+    />
+
+    <!-- Favicon set -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="canonical" href="https://zaeem.example.com/" />
+
+    <!-- Open Graph & WhatsApp sharing card (1200x630) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Zaeem" />
+    <meta property="og:title" content="Zaeem — Nine signature dishes, Malabar kitchen &amp; grill" />
+    <meta
+      property="og:description"
+      content="Nine signature Malabar & Arabian dishes prepared fresh. Build your hotel bill online and send straight on WhatsApp."
+    />
+    <meta property="og:url" content="https://zaeem.example.com/" />
+    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Zaeem — Nine dishes. One name. Order on WhatsApp." />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Zaeem — Nine signature dishes, Malabar kitchen &amp; grill" />
+    <meta
+      name="twitter:description"
+      content="Nine signature Malabar & Arabian dishes prepared fresh. Build your hotel bill online and send straight on WhatsApp."
+    />
+    <meta name="twitter:image" content="/og-image.png" />
+
+    <!-- Preload critical display/body fonts first, then Malayalam Manjari subset -->
+    <link
+      rel="preload"
+      href="/fonts/instrument-serif-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/manrope-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/manjari-malayalam-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/manrope-latin-600-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="image"
+      type="image/avif"
+      imagesrcset="/images/hero/hero-signature-480.avif 480w, /images/hero/hero-signature-768.avif 768w, /images/hero/hero-signature-1200.avif 1200w, /images/hero/hero-signature-1920.avif 1920w"
+      imagesizes="(max-width: 768px) 92vw, 58vw"
+      fetchpriority="high"
+    />
+
+    <!-- Structured Data: Restaurant + Menu + openingHoursSpecification (OWNER-CONFIRM fields noted) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Zaeem",
+        "url": "https://zaeem.example.com/",
+        "image": "https://zaeem.example.com/og-image.png",
+        "servesCuisine": ["Malabar", "Kerala", "Arabian"],
+        "priceRange": "OWNER-CONFIRM",
+        "telephone": "OWNER-CONFIRM",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "OWNER-CONFIRM",
+          "addressLocality": "OWNER-CONFIRM",
+          "addressRegion": "Kerala",
+          "addressCountry": "IN"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "12:00",
+            "closes": "23:00",
+            "description": "OWNER-CONFIRM exact service hours"
+          }
+        ],
+        "hasMenu": {
+          "@type": "Menu",
+          "name": "The Nine",
+          "url": "https://zaeem.example.com/menu",
+          "hasMenuSection": [
+            {
+              "@type": "MenuSection",
+              "name": "The Nine Signature Dishes",
+              "hasMenuItem": [
+                { "@type": "MenuItem", "name": "Chatti Choru", "description": "Steaming rice served inside a seasoned clay chatti alongside a comforting spread of warm accompaniments, packed in earthen heat." },
+                { "@type": "MenuItem", "name": "Kerala Biriyani — Chicken", "description": "Fragrant spiced chicken layered beneath steaming aromatic rice in covered pots, carrying warm roasted spice notes through every spoonful." },
+                { "@type": "MenuItem", "name": "Kerala Biriyani — Mutton", "description": "Tender spiced mutton slow-cooked under steaming aromatic rice in sealed pots, bringing deep comforting warmth and rich savoury aroma." },
+                { "@type": "MenuItem", "name": "Al-Faham Chicken", "description": "Arabian-style spiced chicken grilled slowly over glowing charcoal until smoky at the edges and tender inside, served hot." },
+                { "@type": "MenuItem", "name": "Ghee Rice Chicken", "description": "Warm glossy ghee rice served alongside deeply spiced chicken curry, rich and gently fragrant for scooping up every drop." },
+                { "@type": "MenuItem", "name": "Chicken Curry Parotta", "description": "Flaky layered parotta torn hot off the griddle and paired with thick, warmly spiced chicken curry built for soaking." },
+                { "@type": "MenuItem", "name": "Shawarma", "description": "Flame-roasted spiced meat shaved thin off the vertical spit and wrapped warm with toasted edges and creamy richness." },
+                { "@type": "MenuItem", "name": "Pallikettu", "description": "Spiced roasted chicken steamed inside a tied banana leaf parcel and opened hot on the plate with sliced onion and lime." },
+                { "@type": "MenuItem", "name": "Appam Kolichedi", "description": "Soft lace-edged rice appams plated on a green banana leaf beside a clay bowl of steaming spiced Malabar chicken curry." }
+              ]
+            }
+          ]
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
