@@ -18,8 +18,8 @@
 | 05. Ghee Rice Chicken | `ghee-rice-chicken-{480,768,1200,1920}.{avif,webp}` | `ai-demo` | User-supplied AI demo render (`1024×1024`) | **Active `'ai-demo'`** · Replace with real Zaeem photo or owner approval before launch |
 | 06. Chicken Curry Parotta | `chicken-curry-parotta-{480,768,1200,1920}.{avif,webp}` | `ai-demo` | User-supplied AI demo render (`1024×1024`) | **Active `'ai-demo'`** · Replace with real Zaeem photo or owner approval before launch |
 | 07. Shawarma | `shawarma-{480,768,1200,1920}.{avif,webp}` | `ai-demo` | User-supplied AI demo render (`1024×1024`) | **Active `'ai-demo'`** · Replace with real Zaeem photo or owner approval before launch |
-| 08. Pallikettu | `pallikettu-{480,768,1200,1920}.{avif,webp}` | `ai-demo` | User-supplied AI demo render (`Steaming Chicken Pallikettu on Banana Leaf.png`) | **Active `'ai-demo'`** · Confirm kitchen plating & replace with real Zaeem photo before launch |
-| 09. Appam Kolichedi | `appam-kolichedi-{480,768,1200,1920}.{avif,webp}` | `ai-demo` | User-supplied AI demo render (`Kerala Appam and Chicken Curry Feast.png`) | **Active `'ai-demo'`** · Confirm kitchen plating & replace with real Zaeem photo before launch |
+| 08. Pallikettu | `pallikettu-{480,768,1200,1920}.{avif,webp}` | `ai-demo` | User-supplied AI demo render (`Steaming Chicken Pallikettu on Banana Leaf.png`) | **Owner approved** active responsive asset |
+| 09. Appam Pollichathu | `appam-pollichathu-{480,768,1200,1920}.{avif,webp}` | `ai-demo` | Generated editorial photograph (`appam-pollichathu.png`) replacing earlier Appam Kolichedi asset | **Active regenerated asset** · Soft Kerala appams & roast masala in charred banana leaf |
 
 ---
 
@@ -53,6 +53,6 @@
 | `pending-dish-placeholder` | Designed editorial arch card (`SVG`, `source: 'licensed'`) | `zaeem/public/images/dishes/pending-dish-placeholder.svg` | Legacy/fallback SVG kept on disk; all 9 dishes now use active responsive `.avif`/`.webp` assets. |
 
 **Summary of `'ai-demo'` Slots (`14` total active responsive assets — all export sets present in `public/images/`):**
-- `dishes`: `chatti-choru`, `kerala-biriyani-chicken`, `kerala-biriyani-mutton`, `al-faham-chicken`, `ghee-rice-chicken`, `chicken-curry-parotta`, `shawarma`, `pallikettu`, `appam-kolichedi`
+- `dishes`: `chatti-choru`, `kerala-biriyani-chicken`, `kerala-biriyani-mutton`, `al-faham-chicken`, `ghee-rice-chicken`, `chicken-curry-parotta`, `shawarma`, `pallikettu`, `appam-pollichathu`
 - `hero`: `hero-signature`
 - `atmosphere`: `banana-leaf`, `charcoal-grill`, `spices`, `clay-chatti`

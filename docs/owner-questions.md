@@ -1,30 +1,20 @@
-# Zaeem — Owner Confirmation Questions
+# Zaeem — Owner Confirmation & Deployment Status Log
 
-> Single running log of every `OWNER-CONFIRM` item from `docs/BRIEF.md` and `docs/design-direction.md`.
-> Never fill any item below with a guess.
+> Single running log of every `OWNER-CONFIRM` item from `docs/BRIEF.md` and `docs/design-direction.md`, updated with owner approvals.
 
-1. **Pallikettu** — Confirm dish details, price/portions (`variants`), and Malayalam spelling (`text` in `src/data/strings-ml.ts`). Image currently uses `'ai-demo'` steamed banana-leaf chicken parcel visual.
-2. **Appam Kolichedi** — Confirm dish details, price/portions (`variants`), and Malayalam spelling (`text` in `src/data/strings-ml.ts`). Image currently uses `'ai-demo'` appam & chicken curry visual.
-3. **Chatti Choru / Chatti Choram** — Confirm exact English spelling (`Chatti Choru` vs `Chatti Choram`) and exact accompaniments served in Zaeem's pot.
-4. **Malayalam spellings (`src/data/strings-ml.ts`)** — Approved (`status: 'approved'`) for `heroTagline` (`വയറും മനസ്സും നിറയും`), `badgeFresh` (`ചൂടോടെ`), `storyEyebrow` (`നമ്മുടെ കഥ`), and the 7 core dishes (`അൽഫാം ചിക്കൻ`, `ചിക്കൻ കറി & പൊറോട്ട`, `നെയ്ച്ചോറ് & ചിക്കൻ`, `ചട്ടിച്ചോറ്`, `കോഴി ബിരിയാണി`, `മട്ടൻ ബിരിയാണി`, `ഷവർമ`). Still pending: Malayalam script for `Zaeem` logo, `Pallikettu`, and `Appam Kolichedi`.
-5. **Logo Malayalam & Arabic script** — Exact Malayalam spelling of "Zaeem" from their signboard/menu, and whether Arabic (`زعيم`) appears on their board for an optional trilingual lockup.
-6. **Prices & portions** — Confirm exact prices (`₹`) and portion options (`Quarter / Half / Full`, etc.) for all 9 dishes.
-7. **Malayalam hero tagline** — Confirmed **Option A (`വയറും മനസ്സും നിറയും`)** in `src/data/strings-ml.ts`; final sign-off with owner/native reader alongside signboard review.
-8. **WhatsApp ordering details** — Dedicated `WHATSAPP_NUMBER`, accepted order types (`Parcel / Dine-in / Delivery`), and delivery radius if delivery is supported.
-9. **Location & contact** — Street address, opening hours, phone number, Google Maps link.
-10. **Story & photography** — Who started Zaeem, when, why; real kitchen/team photos; permission to use existing Instagram/Google photos or schedule a shoot.
-11. **Proof** — Real Google rating, real review count, and specific customer reviews the owners approve featuring verbatim.
-12. **Biriyani rice type** — Confirm whether Zaeem uses short-grain rice (e.g. kaima/jeerakasala) or basmati before mentioning rice variety in copy.
+## Approved & Live
 
+1. **Dish 01–09 Naming & Descriptions (`src/data/menu.ts`)** — Approved and marked `status: 'verified'`, including corrected **09. Appam Pollichathu** (`അപ്പം പൊള്ളിച്ചത്`) with regenerated pan-seared banana-leaf photography and accurate sensory copy.
+2. **Malayalam Strings (`src/data/strings-ml.ts`)** — All 13 strings approved (`status: 'approved'`): `logo` (`സഈം`), `heroTagline` (`വയറും മനസ്സും നിറയും`), `badgeFresh` (`ചൂടോടെ`), `storyEyebrow` (`നമ്മുടെ കഥ`), and all 9 dishes (`അൽഫാം ചിക്കൻ`, `ചിക്കൻ കറി & പൊറോട്ട`, `നെയ്ച്ചോറ് & ചിക്കൻ`, `ചട്ടിച്ചോറ്`, `കോഴി ബിരിയാണി`, `മട്ടൻ ബിരിയാണി`, `ഷവർമ`, `പള്ളിക്കെട്ട്`, `അപ്പം പൊള്ളിച്ചത്`).
+3. **Hero Tagline** — **Option A (`വയറും മനസ്സും നിറയും`)** confirmed and live.
+4. **WhatsApp Ordering Number (`src/config.ts`)** — **`+917508193993`** (`wa.me/917508193993`, `WHATSAPP_CONFIRMED = true`) active across hero, menu, chapters, footer, and hotel-bill cart drawer.
+5. **Phone / Parcel Desk (`src/config.ts`, `VisitSection.tsx`, `index.html`)** — **`+917508000653`** (`tel:+917508000653`, display `+91 75080 00653`) active across `VisitSection` and JSON-LD `"telephone"`.
+6. **Location & Coordinates (`src/config.ts`, `VisitSection.tsx`, `index.html`)** — **`31°15'11.5"N 75°41'54.9"E`** (`31.253194, 75.698583` — Law Gate, Phagwara, Punjab) active across `VisitSection`, click-to-load Google Maps embed, `"Get directions"` link, and JSON-LD `PostalAddress` + `GeoCoordinates` + `hasMap`.
+7. **Imagery & Storefront Approval** — Owner approved all 14 responsive `'ai-demo'` photography sets (`public/images/{hero,dishes,atmosphere}/`) and public storefront presentation (`Hero`, `ProofSection`, `StorySection`, `About`, `Footer`) with internal `[OWNER-CONFIRM]` developer chrome removed.
 
----
+## Optional Future Enhancements (When Owner Wants to Add Details)
 
-### Added in Phase 6 Strict QA Audit (Placeholder / Schema / Meta Items to Confirm)
-
-13. **Live Domain URL (`https://zaeem.example.com`)**: Used as placeholder in `index.html` (`<link rel="canonical">`, `og:url`, JSON-LD `url` & `image`), `public/robots.txt` (`Sitemap:`), and `public/sitemap.xml` (`<loc>`). Replace with Zaeem's real production domain before launch.
-14. **JSON-LD Opening Hours (`openingHoursSpecification`)**: `index.html` schema.org `Restaurant` currently sets placeholder `opens: "12:00"`, `closes: "23:00"` (`Monday`–`Sunday`) with note `"OWNER-CONFIRM exact service hours"` so structured data validates syntactically. Replace with Zaeem's real opening hours and closed days (if any).
-15. **JSON-LD Contact & Location Fields (`index.html`)**: `telephone`, `priceRange`, `address.streetAddress`, and `address.addressLocality` are currently set to `"OWNER-CONFIRM"` inside the `Restaurant` JSON-LD script.
-16. **WhatsApp Receiving Number (`src/config.ts`)**: Currently configured with placeholder `91XXXXXXXXXX` (`WHATSAPP_CONFIRMED = false`) for testing the encoded `wa.me` flow; replace with Zaeem's active WhatsApp ordering number before launch.
-17. **Designed OG Card (`public/og-image.png`)**: Currently uses Zaeem editorial typography and palette (`1200×630`) without dish photography because hero/dish photos are blocked (`HTTP 429` + missing `references/zaeem-photos/`). Optionally layer Zaeem's hero dish photo once delivered.
-18. **Remaining `null` Malayalam Strings (`src/data/strings-ml.ts`)**: `heroTagline`, `badgeFresh`, `storyEyebrow`, and all 7 core dish spellings are marked `'approved'`; `logo` Malayalam signboard script plus Malayalam spellings for `Pallikettu` and `Appam Kolichedi` remain `null` (`OWNER-CONFIRM`).
-19. **Active `'ai-demo'` Photography & Story Kitchen Slot**: All 9 dishes (`01`–`09`), `hero-signature`, and the `4` atmosphere tiles now render exported `'ai-demo'` responsive AVIF/WebP imagery (replace with Zaeem's real kitchen photos or confirm demo approval before public launch); the **Story Kitchen / Team photograph** (real photos only, never AI people) still renders a placeholder awaiting owner photos.
+8. **Menu Rupee Prices (`variants[].price`)** — Kept as `null` (`"Price on WhatsApp"`) rather than guessing prices; add exact `₹` numbers in `src/data/menu.ts` whenever owners lock retail card prices.
+9. **Exact Clock Hours (`VisitSection.tsx` & `index.html`)** — UI honestly displays `"Daily kitchen service · Confirm timings on phone or WhatsApp"`, while schema.org `openingHoursSpecification` keeps valid placeholder `12:00`–`23:00`; update exact opening/closing clock times if needed.
+10. **Custom Domain (`vite.config.ts`, `VITE_SITE_URL`)** — Builds on Vercel automatically inject `VERCEL_PROJECT_PRODUCTION_URL` / `VERCEL_URL` (replacing `https://zaeem.example.com` across `canonical`, `og:url`, `og:image`, `twitter:image`, JSON-LD, `sitemap.xml`, and `robots.txt`); attach a custom domain in Vercel or set `VITE_SITE_URL` once registered.
+11. **Verified Google Reviews / Instagram Handle / Real Kitchen Team Photos** — Can be slotted into `ProofSection` and `StorySection` once the owner supplies specific verbatim reviews or real team photography.

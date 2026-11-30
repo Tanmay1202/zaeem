@@ -75,7 +75,7 @@
       fetchpriority="high"
     />
 
-    <!-- Structured Data: Restaurant + Menu + openingHoursSpecification (OWNER-CONFIRM fields noted) -->
+    <!-- Structured Data: Restaurant + Menu + openingHoursSpecification -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -84,13 +84,19 @@
         "url": "https://zaeem.example.com/",
         "image": "https://zaeem.example.com/og-image.png",
         "servesCuisine": ["Malabar", "Kerala", "Arabian"],
-        "priceRange": "OWNER-CONFIRM",
-        "telephone": "OWNER-CONFIRM",
+        "priceRange": "On WhatsApp",
+        "telephone": "+917508000653",
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=31.253194,75.698583",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 31.253194,
+          "longitude": 75.698583
+        },
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "OWNER-CONFIRM",
-          "addressLocality": "OWNER-CONFIRM",
-          "addressRegion": "Kerala",
+          "streetAddress": "Law Gate",
+          "addressLocality": "Phagwara",
+          "addressRegion": "Punjab",
           "addressCountry": "IN"
         },
         "openingHoursSpecification": [
@@ -107,7 +113,7 @@
             ],
             "opens": "12:00",
             "closes": "23:00",
-            "description": "OWNER-CONFIRM exact service hours"
+            "description": "Confirm daily kitchen service timings via phone or WhatsApp"
           }
         ],
         "hasMenu": {
@@ -127,7 +133,7 @@
                 { "@type": "MenuItem", "name": "Chicken Curry Parotta", "description": "Flaky layered parotta torn hot off the griddle and paired with thick, warmly spiced chicken curry built for soaking." },
                 { "@type": "MenuItem", "name": "Shawarma", "description": "Flame-roasted spiced meat shaved thin off the vertical spit and wrapped warm with toasted edges and creamy richness." },
                 { "@type": "MenuItem", "name": "Pallikettu", "description": "Spiced roasted chicken steamed inside a tied banana leaf parcel and opened hot on the plate with sliced onion and lime." },
-                { "@type": "MenuItem", "name": "Appam Kolichedi", "description": "Soft lace-edged rice appams plated on a green banana leaf beside a clay bowl of steaming spiced Malabar chicken curry." }
+                { "@type": "MenuItem", "name": "Appam Pollichathu", "description": "Soft lace-edged rice appams layered with thick spiced Kerala roast masala inside a pan-seared banana leaf parcel, opened smoky and steaming hot." }
               ]
             }
           ]

@@ -56,7 +56,7 @@ Everything generated in the Phase-1 exploration mockups (`references/mockup-A/B/
 | `--smoke` | `#3A3530` | Subtle dark surface / hover state and caption text on `--rice` (**10.6:1+**). |
 | `--brass` | `#C9A84C` | Thin decorative borders, jaali dividers (≤ 8% opacity), and large numerals on `--charcoal` (**8.23:1**). |
 | `--brass-numeral` | `#9C781C` | Large chapter numerals (`01`–`09`, ≥ 32px) on `--rice` (**3.65:1**, passes AA large text). |
-| `--brass-text` | `#826212` | Small uppercase eyebrows/labels on `--rice` (**5.04:1**, passes AA normal text). |
+| `--brass-text` | `#73560C` | Small uppercase eyebrows/labels on `--rice` (**6.25:1**, passes AA normal text). |
 | `--leaf-on-dark` | `#7DB88A` | Lightened banana-leaf green for Malayalam dish names on `--charcoal` (**8.15:1**). |
 | `--chilli-on-dark` | `#E87A5D` | Lightened chilli for placeholders/links on `--charcoal` (**6.61:1**). |
 
@@ -97,7 +97,7 @@ Everything generated in the Phase-1 exploration mockups (`references/mockup-A/B/
 > **Surface rule:** `--rice` throughout, except **one** full-bleed `--charcoal` chapter for Al-Faham.
 
 1. **Header + Hero (0–700px):**
-   - Sticky 56px header: `"Zaeem"` + `[OWNER-CONFIRM]` Malayalam signboard placeholder, nav trigger, bill button with count, `"Order on WhatsApp"`.
+   - Sticky 56px header: `"Zaeem · സഈം"` bilingual signboard lockup, nav links, bill button with count, `"Order on WhatsApp"`.
    - Hero dish photograph (`4:5` mobile / `16:9` desktop): real Zaeem Biriyani or Chatti Choru photo (never sadya/thali).
    - Headline (`--display-1`), single Malayalam hero line (`വയറും മനസ്സും നിറയും` — Option A), two CTAs (`View the menu`, `Order on WhatsApp`), and `[Google rating · review count — OWNER-CONFIRM]` proof chip.
    - **Owner test:** Food + two CTAs + proof placeholder.
@@ -108,7 +108,7 @@ Everything generated in the Phase-1 exploration mockups (`references/mockup-A/B/
    - **Owner test:** Food + ordering actions.
 
 3. **Dishes 02–09 + Single Charcoal Grill Chapter (1400–6500px):**
-   - Light `--rice` chapters (`Chatti Choru`, `Kerala Biriyani — Chicken`, `Kerala Biriyani — Mutton`, `Ghee Rice Chicken`, `Chicken Curry Parotta`, `Shawarma`, `Pallikettu`, `Appam Kolichedi`).
+   - Light `--rice` chapters (`Chatti Choru`, `Kerala Biriyani — Chicken`, `Kerala Biriyani — Mutton`, `Ghee Rice Chicken`, `Chicken Curry Parotta`, `Shawarma`, `Pallikettu`, `Appam Pollichathu`).
    - **Al-Faham Chicken (`അൽഫാം ചിക്കൻ`)** transitions full-bleed to `--charcoal` (`#14110E`) with `--rice` headline, `--leaf-on-dark` Malayalam subtitle, `--brass` numeral, and arched charcoal-grill photography. Returns to `--rice` immediately afterward.
    - **Owner test:** Every viewport contains arched food imagery and ordering actions.
 

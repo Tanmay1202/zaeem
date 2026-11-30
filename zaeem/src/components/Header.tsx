@@ -1,5 +1,6 @@
 import { MessageCircle, ReceiptText } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
+import { stringsMl } from '../data/strings-ml';
 import { Button } from './Button';
 
 export function Header({
@@ -12,6 +13,7 @@ export function Header({
   onOrderWhatsApp: () => void;
 }) {
   const { pathname } = useLocation();
+  const logoMl = stringsMl.logo.text;
 
   const navLinkClass = (active: boolean) =>
     `inline-flex min-h-11 items-center px-2 font-sans text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-chilli ${
@@ -20,21 +22,27 @@ export function Header({
 
   return (
     <header className="sticky top-0 z-40 border-b border-ink/10 bg-rice/95 backdrop-blur-sm">
-      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-1.5 px-3 sm:px-5 md:h-[72px] md:px-10">
+      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-1 px-2.5 sm:px-5 md:h-[72px] md:px-10">
         {/* Logo Lockup */}
         <Link
           to="/"
-          className="flex shrink-0 items-baseline gap-2 min-h-11 py-1.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-chilli"
+          className="flex shrink-0 items-baseline gap-1 sm:gap-1.5 min-h-11 py-1.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-chilli"
         >
-          <span className="font-display text-[26px] leading-none text-ink sm:text-[28px] md:text-[34px]">
+          <span className="font-display text-[24px] leading-none text-ink sm:text-[28px] md:text-[34px]">
             Zaeem
           </span>
-          <span
-            className="hidden sm:inline-block rounded-sm border border-dashed border-chilli/50 px-1.5 py-0.5 font-sans text-[10px] font-semibold text-chilli"
-            title="Exact Malayalam spelling from restaurant board — OWNER-CONFIRM"
-          >
-            [ML · OWNER-CONFIRM]
-          </span>
+          {logoMl ? (
+            <span lang="ml" className="text-[13px] leading-[1.6] text-leaf sm:text-[15px] md:text-lg">
+              {logoMl}
+            </span>
+          ) : (
+            <span
+              className="hidden sm:inline-block rounded-sm border border-dashed border-chilli/50 px-1.5 py-0.5 font-sans text-[10px] font-semibold text-chilli"
+              title="Exact Malayalam spelling from restaurant board — OWNER-CONFIRM"
+            >
+              [ML · OWNER-CONFIRM]
+            </span>
+          )}
         </Link>
 
         {/* Desktop Nav */}
@@ -51,10 +59,10 @@ export function Header({
         </nav>
 
         {/* Actions: Mobile compact nav + Bill + WhatsApp */}
-        <div className="flex shrink-0 items-center gap-1 sm:gap-2">
+        <div className="flex shrink-0 items-center gap-0.5 sm:gap-2">
           <Link
             to="/menu"
-            className={`inline-flex min-h-11 min-w-11 items-center justify-center px-1.5 font-sans text-xs font-semibold md:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-chilli ${
+            className={`inline-flex min-h-11 min-w-11 items-center justify-center px-1 font-sans text-xs font-semibold md:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-chilli ${
               pathname === '/menu' ? 'text-chilli' : 'text-ink/85 hover:text-chilli'
             }`}
           >
@@ -62,7 +70,7 @@ export function Header({
           </Link>
           <Link
             to="/about"
-            className={`inline-flex min-h-11 min-w-11 items-center justify-center px-1.5 font-sans text-xs font-semibold md:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-chilli ${
+            className={`inline-flex min-h-11 min-w-11 items-center justify-center px-1 font-sans text-xs font-semibold md:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-chilli ${
               pathname === '/about' ? 'text-chilli' : 'text-ink/85 hover:text-chilli'
             }`}
           >

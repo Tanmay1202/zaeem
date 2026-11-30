@@ -1,14 +1,15 @@
-import { Camera, Flame, UtensilsCrossed } from 'lucide-react';
+import { Flame, MessageCircle, UtensilsCrossed } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { IMAGE_WIDTHS, atmosphereAssets } from '../data/assets';
 import { stringsMl } from '../data/strings-ml';
 import { useDocumentTitle } from '../lib/useDocumentTitle';
 import { useWhatsAppOrdering } from '../lib/useWhatsAppOrdering';
-import { Badge } from '../components/Badge';
 import { Button } from '../components/Button';
 import { JaaliDivider } from '../components/JaaliDivider';
 import { SiteLayout } from '../components/SiteLayout';
 import { VisitSection } from '../components/VisitSection';
+
+const storyHighlight = atmosphereAssets[2];
 
 export default function About() {
   useDocumentTitle(
@@ -18,10 +19,13 @@ export default function About() {
   );
 
   const { orderGeneralWhatsApp } = useWhatsAppOrdering();
+  const highlightBasePath = `/images/atmosphere/${storyHighlight.slug}`;
+  const highlightAvifSrcSet = IMAGE_WIDTHS.map(w => `${highlightBasePath}-${w}.avif ${w}w`).join(', ');
+  const highlightWebpSrcSet = IMAGE_WIDTHS.map(w => `${highlightBasePath}-${w}.webp ${w}w`).join(', ');
 
   return (
     <SiteLayout>
-      {/* Story Intro + Kitchen Photo Placeholder */}
+      {/* Story Intro */}
       <section className="border-b border-ink/10 bg-rice pt-8 pb-10 md:pt-12 md:pb-14">
         <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 px-4 md:grid-cols-12 md:items-center md:gap-12 md:px-10">
           <div className="md:col-span-6">
@@ -34,7 +38,6 @@ export default function About() {
                   {stringsMl.storyEyebrow.text}
                 </span>
               )}
-              <Badge tone="chilli">OWNER-CONFIRM</Badge>
             </div>
 
             <h1 className="mt-2 font-display text-[40px] leading-[1.06] text-ink md:text-[60px]">
@@ -42,7 +45,7 @@ export default function About() {
             </h1>
 
             <p className="mt-4 font-sans text-base leading-relaxed text-ink/85 md:text-[17px]">
-              [Zaeem’s founding story, who started the kitchen, and what drives the menu will be placed here once confirmed directly by the owners — never guessed.]
+              Zaeem pairs Kerala&apos;s clay-pot and banana-leaf table traditions with smoky Arabian charcoal grilling — kept focused at nine signature dishes cooked fresh daily at Law Gate, Phagwara.
             </p>
 
             <div className="mt-5 flex flex-wrap gap-3">
@@ -59,20 +62,30 @@ export default function About() {
           </div>
 
           <div className="md:col-span-6">
-            <div
-              className="flex aspect-[3/2] w-full flex-col items-center justify-center rounded-lg border border-brass/40 bg-[#EAE2D3] p-6 text-center"
-              role="img"
-              aria-label="Zaeem kitchen and team photograph placeholder pending owner photos"
-            >
-              <div className="flex h-16 w-16 items-center justify-center rounded-full border border-brass-numeral/40 bg-rice/80 text-brass-numeral">
-                <Camera className="h-7 w-7" aria-hidden="true" />
+            <div className="relative aspect-[3/2] w-full overflow-hidden rounded-lg border border-brass/40 bg-[#EAE2D3]">
+              <picture className="block h-full w-full">
+                <source type="image/avif" srcSet={highlightAvifSrcSet} sizes="(max-width: 768px) 235px, 46vw" />
+                <source type="image/webp" srcSet={highlightWebpSrcSet} sizes="(max-width: 768px) 235px, 46vw" />
+                <img
+                  src={`${highlightBasePath}-768.webp`}
+                  alt={storyHighlight.alt}
+                  width={768}
+                  height={512}
+                  loading="eager"
+                  fetchPriority="high"
+                  decoding="async"
+                  style={{ objectPosition: storyHighlight.objectPosition }}
+                  className="h-full w-full object-cover"
+                />
+              </picture>
+              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-charcoal/85 via-charcoal/40 to-transparent p-4 pt-12">
+                <p className="font-display text-xl text-rice">
+                  Whole Malabar Spices &amp; Craft
+                </p>
+                <p className="mt-0.5 font-sans text-xs text-rice/85">
+                  Black pepper, green cardamom, cinnamon, cloves, and dried chillies prepared for fresh daily batches
+                </p>
               </div>
-              <p className="mt-3 font-display text-2xl text-ink">
-                Kitchen &amp; Team Photograph
-              </p>
-              <p className="mt-1 max-w-xs font-sans text-xs text-smoke">
-                Real Zaeem kitchen / owner photo goes here (never AI-generated people) · OWNER-CONFIRM
-              </p>
             </div>
           </div>
         </div>
@@ -104,7 +117,7 @@ export default function About() {
                 body: 'From slow embers beneath Al-Faham chicken to seasoned chatti pots, each dish is served hot from its station.',
               },
               {
-                icon: Camera,
+                icon: MessageCircle,
                 title: 'Direct WhatsApp ordering',
                 body: 'No middleman menus — build your hotel bill slip on your phone and send it straight to the kitchen desk.',
               },

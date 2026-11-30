@@ -3,7 +3,7 @@
  *
  * Dev-only route showing:
  * - Fonts loaded per BRIEF section 8 (Instrument Serif, Manrope, Manjari, Noto Serif Malayalam, Chilanka)
- * - Logo lockup: "Zaeem" + Malayalam signboard placeholder (OWNER-CONFIRM)
+ * - Logo lockup: "Zaeem · സഈം" bilingual signboard lockup
  * - Bilingual dish-name lockup for all 9 dishes on light (--rice) & dark (--charcoal)
  * - Three-size Malayalam conjunct & chillu rendering check
  * - One dish chapter with arched image mask + jaali divider band
@@ -14,9 +14,10 @@ import '@fontsource/chilanka/malayalam-400.css'
 import './DevType.css'
 
 const uiMalayalamStrings: { key: string; label: string; ml: string }[] = [
+  { key: 'logo', label: 'Signboard title (approved)', ml: 'സഈം' },
   { key: 'heroTagline', label: 'Hero tagline (approved)', ml: 'വയറും മനസ്സും നിറയും' },
-  { key: 'badgeFresh', label: 'Fresh badge (draft)', ml: 'ചൂടോടെ' },
-  { key: 'storyEyebrow', label: 'Story eyebrow (draft)', ml: 'നമ്മുടെ കഥ' },
+  { key: 'badgeFresh', label: 'Fresh badge (approved)', ml: 'ചൂടോടെ' },
+  { key: 'storyEyebrow', label: 'Story eyebrow (approved)', ml: 'നമ്മുടെ കഥ' },
 ]
 
 /* ---- All nine dishes from BRIEF.md section 8 ---- */
@@ -28,8 +29,8 @@ const dishes: { num: string; en: string; ml: string | null; note?: string }[] = 
   { num: '05', en: 'Kerala Biriyani — Chicken', ml: 'കോഴി ബിരിയാണി' },
   { num: '06', en: 'Kerala Biriyani — Mutton',  ml: 'മട്ടൻ ബിരിയാണി' },
   { num: '07', en: 'Shawarma',                  ml: 'ഷവർമ' },
-  { num: '08', en: 'Pallikettu',                ml: null, note: 'OWNER-CONFIRM' },
-  { num: '09', en: 'Appam Kolichedi',           ml: null, note: 'OWNER-CONFIRM' },
+  { num: '08', en: 'Pallikettu',                ml: 'പള്ളിക്കെട്ട്', note: 'Approved' },
+  { num: '09', en: 'Appam Pollichathu',         ml: 'അപ്പം പൊള്ളിച്ചത്', note: 'Approved' },
 ]
 
 function DishNameLockup({
@@ -68,8 +69,16 @@ function LogoLockup({ dark = false }: { dark?: boolean }) {
       <div className="logo-lockup">
         <span className="logo-lockup__en">Zaeem</span>
         <span className="logo-lockup__sep" aria-hidden="true">·</span>
-        <span className="logo-lockup__ml-placeholder">
-          [Malayalam · OWNER-CONFIRM]
+        <span
+          className="dish-name-lockup__ml"
+          lang="ml"
+          style={{
+            marginTop: 0,
+            fontSize: '20px',
+            color: dark ? '#7DB88A' : 'var(--leaf)',
+          }}
+        >
+          സഈം
         </span>
       </div>
     </div>
@@ -100,7 +109,7 @@ function ColourSwatches() {
     { name: 'leaf', hex: '#2F5D3A' },
     { name: 'charcoal', hex: '#14110E' },
     { name: 'brass', hex: '#C9A84C' },
-    { name: 'brass-text', hex: '#826212' },
+    { name: 'brass-text', hex: '#73560C' },
   ]
   return (
     <div className="swatch-row">
@@ -128,7 +137,7 @@ export default function TypeSpecimen() {
 
       {/* 1 — Logo lockup */}
       <section className="dev-type__section">
-        <div className="dev-type__section-label">1. Logo Lockup — English + Malayalam Placeholder</div>
+        <div className="dev-type__section-label">1. Logo Lockup — Zaeem · സഈം</div>
         <div className="logo-lockup-pair">
           <LogoLockup />
           <LogoLockup dark />
@@ -163,7 +172,7 @@ export default function TypeSpecimen() {
         <div className="type-scale-row">
           <div className="type-scale-row__label">--body · Manrope 400 · 16px → 18px</div>
           <div className="type-scale-row__sample--body">
-            Arabian-style spiced chicken grilled slowly over charcoal, served hot from the grill — portions and sides pending owner confirmation.
+            Arabian-style spiced chicken grilled slowly over glowing charcoal until smoky at the edges and tender inside, served hot.
           </div>
         </div>
 
@@ -174,7 +183,7 @@ export default function TypeSpecimen() {
 
         <div className="type-scale-row">
           <div className="type-scale-row__label">--price · Manrope 600 · 18px → 22px · tabular-nums</div>
-          <div className="type-scale-row__sample--price">₹___ · Price on WhatsApp [OWNER-CONFIRM]</div>
+          <div className="type-scale-row__sample--price">₹___ · Price on WhatsApp</div>
         </div>
 
         <div className="type-scale-row">
@@ -276,14 +285,11 @@ export default function TypeSpecimen() {
           <div className="dish-chapter__content">
             <DishNameLockup en="Kerala Biriyani — Chicken" ml="കോഴി ബിരിയാണി" />
             <p className="dish-chapter__description">
-              Malabar-style spiced chicken biriyani served steaming hot — rice type, sides, and portion pricing pending owner confirmation.
+              Fragrant spiced chicken layered beneath steaming aromatic rice in covered pots, carrying warm roasted spice notes through every spoonful.
             </p>
             <div className="dish-chapter__price-row" role="group" aria-label="Portion variants">
               <button type="button" className="dish-chapter__variant dish-chapter__variant--active">
-                Portion 1 · Price on WhatsApp
-              </button>
-              <button type="button" className="dish-chapter__variant">
-                Portion 2 · OWNER-CONFIRM
+                Standard · Price on WhatsApp
               </button>
             </div>
             <div className="dish-chapter__actions">
@@ -298,7 +304,7 @@ export default function TypeSpecimen() {
       {/* 7 — Dev footer note */}
       <section className="dev-type__section">
         <p style={{ fontFamily: 'var(--font-body)', fontSize: '12px', color: 'var(--smoke)' }}>
-          Dev-only route (/dev/type) · All Malayalam strings are drafts pending owner confirmation · Prices and signboard name marked OWNER-CONFIRM
+          Dev-only route (/dev/type) · All 13 Malayalam signboard, UI, and dish strings approved
         </p>
       </section>
     </main>

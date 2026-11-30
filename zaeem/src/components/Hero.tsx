@@ -113,11 +113,11 @@ export function Hero({ onOrderWhatsApp }: { onOrderWhatsApp: () => void }) {
             </Button>
           </div>
 
-          {/* Proof chip — OWNER-CONFIRM placeholder only */}
+          {/* Kitchen & Location Chip */}
           <div className="mt-4 inline-flex items-center gap-2 rounded-full border border-ink/15 bg-rice-card px-3 py-1.5 font-sans text-xs text-smoke">
             <Star className="h-3.5 w-3.5 text-brass-numeral" aria-hidden="true" />
-            <span>Google rating &amp; reviews · </span>
-            <span className="font-semibold text-chilli">OWNER-CONFIRM</span>
+            <span>Nine signature dishes · </span>
+            <span className="font-semibold text-leaf">Law Gate, Phagwara</span>
           </div>
         </div>
       </div>

@@ -67,7 +67,7 @@ export function DishMedia({
       variant === 'chapter'
         ? '(max-width: 768px) 92vw, 45vw'
         : variant === 'card'
-          ? '(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 360px'
+          ? '(max-width: 640px) 235px, (max-width: 1024px) 46vw, 360px'
           : '204px';
 
     return (

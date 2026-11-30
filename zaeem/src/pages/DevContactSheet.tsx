@@ -1,10 +1,8 @@
 /**
  * /dev/contact-sheet — Image Consistency Check Page
  *
- * Displays Hero (16:9 + 4:5), all 9 Dishes (4:5 + 3:2), and 4 Atmosphere slots (4:5 + 3:2)
- * side by side using AVIF + WebP srcsets where available, designed placeholder SVGs
- * for unconfirmed dishes (Pallikettu, Appam Kolichedi), and explicit blocked-status cards
- * when AI demo image generation capacity is exhausted.
+ * Side-by-side preview of Hero (16:9 + 4:5), all 9 Dishes (4:5 + 3:2), and 4 Atmosphere slots (4:5 + 3:2)
+ * using responsive AVIF + WebP srcsets.
  */
 import { menuDishes } from '../data/menu';
 import {
@@ -83,7 +81,7 @@ export default function DevContactSheet() {
           Side-by-side image consistency check across Hero (16:9 &amp; 4:5), The Nine dishes (4:5 &amp; 3:2), and 4 Atmosphere slots (4:5 &amp; 3:2). Target export formats: AVIF + WebP at 480 / 768 / 1200 / 1920 widths.
         </p>
         <div className="contact-sheet__notice" role="status">
-          <strong>Asset pipeline status:</strong> Hero, all 9 dishes (including Pallikettu &amp; Appam Kolichedi), and all 4 atmosphere slots are exported at <code>480 / 768 / 1200 / 1920</code> widths in AVIF &amp; WebP (marked <code>ai-demo</code> until replaced with Zaeem&apos;s own kitchen shoot or owner-approved).
+          <strong>Asset pipeline status:</strong> Hero, all 9 dishes (including Pallikettu &amp; Appam Pollichathu), and all 4 atmosphere slots are exported at <code>480 / 768 / 1200 / 1920</code> widths in AVIF &amp; WebP and approved for use.
         </div>
       </header>
 

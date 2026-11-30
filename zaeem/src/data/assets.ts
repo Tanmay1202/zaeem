@@ -19,8 +19,8 @@ export const dishAssetAvailability: Record<string, boolean> = {
   'ghee-rice-chicken': true,
   'chicken-curry-parotta': true,
   'shawarma': true,
-  'pallikettu': true, // designed placeholder SVG
-  'appam-kolichedi': true, // designed placeholder SVG
+  'pallikettu': true,
+  'appam-pollichathu': true,
 };
 
 /**
@@ -36,7 +36,7 @@ export const dishObjectPositions: Record<string, string> = {
   'chicken-curry-parotta': '48% 52%',
   'shawarma': '50% 54%',
   'pallikettu': '50% 54%',
-  'appam-kolichedi': '50% 52%',
+  'appam-pollichathu': '50% 50%',
 };
 
 export const heroAsset = {

@@ -1,9 +1,15 @@
-import { Camera, MapPin } from 'lucide-react';
+import { MapPin } from 'lucide-react';
+import { IMAGE_WIDTHS, atmosphereAssets } from '../data/assets';
 import { stringsMl } from '../data/strings-ml';
-import { Badge } from './Badge';
 import { Button } from './Button';
 
+const storyVessel = atmosphereAssets[3];
+
 export function StorySection() {
+  const basePath = `/images/atmosphere/${storyVessel.slug}`;
+  const avifSrcSet = IMAGE_WIDTHS.map(w => `${basePath}-${w}.avif ${w}w`).join(', ');
+  const webpSrcSet = IMAGE_WIDTHS.map(w => `${basePath}-${w}.webp ${w}w`).join(', ');
+
   return (
     <section id="story" className="border-b border-ink/10 bg-rice py-10 md:py-16">
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 px-4 md:grid-cols-12 md:items-center md:gap-12 md:px-10">
@@ -18,7 +24,6 @@ export function StorySection() {
                 {stringsMl.storyEyebrow.text}
               </span>
             )}
-            <Badge tone="chilli">OWNER-CONFIRM</Badge>
           </div>
 
           <h2 className="mt-2 font-display text-[32px] leading-[1.12] text-ink md:text-[48px]">
@@ -26,7 +31,7 @@ export function StorySection() {
           </h2>
 
           <p className="mt-3 font-sans text-base leading-relaxed text-ink/85 md:text-[17px]">
-            [Who started Zaeem, when it opened, and what the kitchen is proudest of will go here once confirmed directly with the owners — no guessed history.]
+            Zaeem keeps the board deliberate: nine Malabar and Arabian plates prepared to order — earthen chatti choru spreads, steamed pallikettu, leaf-seared appam pollichathu, charcoal Al-Faham, biriyani, ghee rice, and flaky parotta at Law Gate, Phagwara.
           </p>
 
           <div className="mt-5 flex flex-wrap gap-3">
@@ -37,22 +42,31 @@ export function StorySection() {
           </div>
         </div>
 
-        {/* Real Kitchen / Team Photo Slot (never AI-generated people) */}
+        {/* Kitchen Craft Visual */}
         <div className="md:col-span-6">
-          <div
-            className="relative flex aspect-[3/2] w-full flex-col items-center justify-center overflow-hidden rounded-lg border border-brass/40 bg-[#EAE2D3] p-6 text-center"
-            role="img"
-            aria-label="Zaeem kitchen and team photograph placeholder pending owner photos"
-          >
-            <div className="flex h-16 w-16 items-center justify-center rounded-full border border-brass-numeral/40 bg-rice/80 text-brass-numeral">
-              <Camera className="h-7 w-7" aria-hidden="true" />
+          <div className="relative aspect-[3/2] w-full overflow-hidden rounded-lg border border-brass/40 bg-[#EAE2D3]">
+            <picture className="block h-full w-full">
+              <source type="image/avif" srcSet={avifSrcSet} sizes="(max-width: 768px) 235px, 46vw" />
+              <source type="image/webp" srcSet={webpSrcSet} sizes="(max-width: 768px) 235px, 46vw" />
+              <img
+                src={`${basePath}-768.webp`}
+                alt={storyVessel.alt}
+                width={768}
+                height={512}
+                loading="lazy"
+                decoding="async"
+                style={{ objectPosition: storyVessel.objectPosition }}
+                className="h-full w-full object-cover"
+              />
+            </picture>
+            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-charcoal/85 via-charcoal/40 to-transparent p-4 pt-12">
+              <p className="font-display text-xl text-rice">
+                Seasoned Clay Chatti &amp; Flame
+              </p>
+              <p className="mt-0.5 font-sans text-xs text-rice/85">
+                Traditional earthen vessels and banana-leaf heat behind Zaeem&apos;s nine dishes
+              </p>
             </div>
-            <p className="mt-3 font-display text-2xl text-ink">
-              Kitchen &amp; Team Photograph
-            </p>
-            <p className="mt-1 max-w-xs font-sans text-xs text-smoke">
-              Real Zaeem kitchen / owner photo goes here (never AI-generated people) · OWNER-CONFIRM
-            </p>
           </div>
         </div>
       </div>

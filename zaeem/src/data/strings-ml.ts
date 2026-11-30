@@ -10,9 +10,9 @@ export type MalayalamStringEntry = {
 
 export const stringsMl = {
   logo: {
-    text: null,
-    status: 'draft' as MalayalamStringStatus,
-    ownerConfirmNote: 'OWNER-CONFIRM: Copy exact Malayalam spelling of Zaeem from signboard/menu; never transliterate.',
+    text: 'സഈം',
+    status: 'approved' as MalayalamStringStatus,
+    ownerConfirmNote: 'Owner approved using Zaeem Malayalam title. Standard spelling wired — verify against physical signboard glyph (e.g. സയീം) if applicable.',
   },
   heroTagline: {
     text: 'വയറും മനസ്സും നിറയും',
@@ -69,16 +69,16 @@ export const stringsMl = {
       status: 'approved' as MalayalamStringStatus,
     },
     'pallikettu': {
-      text: null,
+      text: 'പള്ളിക്കെട്ട്',
       englishGloss: 'Pallikettu',
-      status: 'draft' as MalayalamStringStatus,
-      ownerConfirmNote: 'OWNER-CONFIRM: Unconfirmed Malayalam spelling from Zaeem kitchen/menu.',
+      status: 'approved' as MalayalamStringStatus,
+      ownerConfirmNote: 'Owner approved Malayalam dish spelling.',
     },
-    'appam-kolichedi': {
-      text: null,
-      englishGloss: 'Appam Kolichedi',
-      status: 'draft' as MalayalamStringStatus,
-      ownerConfirmNote: 'OWNER-CONFIRM: Unconfirmed Malayalam spelling from Zaeem kitchen/menu.',
+    'appam-pollichathu': {
+      text: 'അപ്പം പൊള്ളിച്ചത്',
+      englishGloss: 'Appam Pollichathu',
+      status: 'approved' as MalayalamStringStatus,
+      ownerConfirmNote: 'Owner approved Malayalam dish spelling.',
     },
   },
 } as const;

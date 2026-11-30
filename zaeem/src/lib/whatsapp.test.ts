@@ -250,4 +250,15 @@ describe('whatsapp message builders', () => {
       expect(decoded).toContain(`• Zaeem Dish Item ${i} (Half) × ${i} — ₹___`);
     }
   });
+
+  it('defaults wa.me links to configured Zaeem number 917508193993', () => {
+    const url = buildSingleDishWhatsAppUrl({
+      name: 'Chatti Choru',
+      variantLabel: 'Regular',
+      includeVariant: false,
+      quantity: 1,
+    });
+    expect(url.startsWith('https://wa.me/917508193993?text=')).toBe(true);
+    expect(decodeWaUrl(url)).toContain('• Chatti Choru × 1');
+  });
 });

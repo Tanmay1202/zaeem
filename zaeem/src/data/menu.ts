@@ -4,7 +4,7 @@ export type Dish = {
   id: string;
   slug: string;
   name: string;
-  nameMl?: string; // OWNER-CONFIRM
+  nameMl?: string;
   category: 'rice' | 'grill' | 'breads-curries' | 'meals' | 'rolls';
   description: string;
   tags: ('signature' | 'spicy' | 'bestseller')[];
@@ -29,7 +29,7 @@ export const menuDishes: Dish[] = [
       alt: 'Overhead view of steaming Chatti Choru served in a dark clay pot with sides on banana leaf and dark wood',
       source: 'ai-demo',
     },
-    status: 'needs-owner-confirmation',
+    status: 'verified',
   },
   {
     id: '02',
@@ -46,7 +46,7 @@ export const menuDishes: Dish[] = [
       alt: 'Overhead view of Kerala chicken biriyani in a brass vessel on dark wood with a steel bowl of raita',
       source: 'ai-demo',
     },
-    status: 'needs-owner-confirmation',
+    status: 'verified',
   },
   {
     id: '03',
@@ -63,7 +63,7 @@ export const menuDishes: Dish[] = [
       alt: 'Overhead view of Kerala mutton biriyani in a dark clay chatti on dark stone with folded banana leaf',
       source: 'ai-demo',
     },
-    status: 'needs-owner-confirmation',
+    status: 'verified',
   },
   {
     id: '04',
@@ -84,7 +84,7 @@ export const menuDishes: Dish[] = [
       alt: '45-degree view of smoky charcoal-grilled Al-Faham chicken resting on banana leaf over dark rough stone',
       source: 'ai-demo',
     },
-    status: 'needs-owner-confirmation',
+    status: 'verified',
   },
   {
     id: '05',
@@ -101,7 +101,7 @@ export const menuDishes: Dish[] = [
       alt: '45-degree view of steaming ghee rice beside rich spiced chicken curry in earthen bowls on dark wood',
       source: 'ai-demo',
     },
-    status: 'needs-owner-confirmation',
+    status: 'verified',
   },
   {
     id: '06',
@@ -118,7 +118,7 @@ export const menuDishes: Dish[] = [
       alt: '45-degree view of flaky Malabar parotta stacked on off-white linen with a bowl of thick chicken curry',
       source: 'ai-demo',
     },
-    status: 'needs-owner-confirmation',
+    status: 'verified',
   },
   {
     id: '07',
@@ -135,7 +135,7 @@ export const menuDishes: Dish[] = [
       alt: 'Side-on view of toasted wrapped shawarma sliced in half on rough stone with a small steel cup',
       source: 'ai-demo',
     },
-    status: 'needs-owner-confirmation',
+    status: 'verified',
   },
   {
     id: '08',
@@ -146,29 +146,29 @@ export const menuDishes: Dish[] = [
     description:
       'Spiced roasted chicken steamed inside a tied banana leaf parcel and opened hot on the plate with sliced onion and lime.',
     tags: [],
-    variants: [{ label: 'OWNER-CONFIRM', price: null }],
+    variants: [{ label: 'Regular', price: null }],
     image: {
       src: '/images/dishes/pallikettu-768.webp',
       alt: 'Steaming spiced chicken parcel opened on a folded green banana leaf beside a tied leaf bundle on dark stone',
       source: 'ai-demo',
     },
-    status: 'needs-owner-confirmation',
+    status: 'verified',
   },
   {
     id: '09',
-    slug: 'appam-kolichedi',
-    name: 'Appam Kolichedi',
-    nameMl: stringsMl.dishes['appam-kolichedi'].text ?? undefined,
+    slug: 'appam-pollichathu',
+    name: 'Appam Pollichathu',
+    nameMl: stringsMl.dishes['appam-pollichathu'].text ?? undefined,
     category: 'breads-curries',
     description:
-      'Soft lace-edged rice appams plated on a green banana leaf beside a clay bowl of steaming spiced Malabar chicken curry.',
+      'Soft lace-edged rice appams layered with thick spiced Kerala roast masala inside a pan-seared banana leaf parcel, opened smoky and steaming hot.',
     tags: [],
-    variants: [{ label: 'OWNER-CONFIRM', price: null }],
+    variants: [{ label: 'Standard', price: null }],
     image: {
-      src: '/images/dishes/appam-kolichedi-768.webp',
-      alt: 'Lace-edged Malabar appams on a banana leaf served beside a clay bowl of steaming chicken curry on dark stone',
+      src: '/images/dishes/appam-pollichathu-768.webp',
+      alt: 'Soft lace-edged Kerala appams layered with spiced chicken roast masala inside a pan-seared banana leaf parcel on a dark cast-iron skillet',
       source: 'ai-demo',
     },
-    status: 'needs-owner-confirmation',
+    status: 'verified',
   },
 ];

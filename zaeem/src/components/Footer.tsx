@@ -1,8 +1,11 @@
 import { MessageCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { stringsMl } from '../data/strings-ml';
 import { Button } from './Button';
 
 export function Footer({ onOrderWhatsApp }: { onOrderWhatsApp: () => void }) {
+  const logoMl = stringsMl.logo.text;
+
   return (
     <footer className="border-t border-ink/10 bg-rice py-10 md:py-12">
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-5 px-4 text-center md:px-10">
@@ -11,9 +14,15 @@ export function Footer({ onOrderWhatsApp }: { onOrderWhatsApp: () => void }) {
           className="inline-flex min-h-11 flex-wrap items-baseline justify-center gap-2.5 px-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-chilli"
         >
           <span className="font-display text-4xl leading-none text-ink">Zaeem</span>
-          <span className="rounded-sm border border-dashed border-chilli/50 px-2 py-0.5 font-sans text-[11px] font-semibold text-chilli">
-            [Malayalam signboard script · OWNER-CONFIRM]
-          </span>
+          {logoMl ? (
+            <span lang="ml" className="text-lg leading-[1.6] text-leaf">
+              {logoMl}
+            </span>
+          ) : (
+            <span className="rounded-sm border border-dashed border-chilli/50 px-2 py-0.5 font-sans text-[11px] font-semibold text-chilli">
+              [Malayalam signboard script · OWNER-CONFIRM]
+            </span>
+          )}
         </Link>
 
         <p className="max-w-md font-sans text-sm text-smoke">
@@ -44,7 +53,7 @@ export function Footer({ onOrderWhatsApp }: { onOrderWhatsApp: () => void }) {
         </nav>
 
         <p className="font-sans text-[11px] text-smoke/80">
-          Zaeem · Prototype preview · All prices, hours, and reviews marked OWNER-CONFIRM
+          Zaeem · Malabar Kitchen &amp; Grill · Law Gate, Phagwara · +91 75080 00653
         </p>
       </div>
     </footer>

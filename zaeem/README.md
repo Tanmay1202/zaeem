@@ -1,32 +1,33 @@
-# React + TypeScript + Vite
+# Zaeem — Web App (`zaeem/`)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Vite + React + TypeScript storefront for Zaeem.
 
-Currently, two official plugins are available:
+## Local Development
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+cd zaeem
+npm ci
+npm test
+npm run lint
+npm run build
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Deploying to Vercel
+
+This project includes Vercel SPA routing, cache headers, and dynamic site-origin metadata injection out of the box:
+
+### Option A — Vercel Dashboard / Git Import (Recommended)
+1. Import the repository into Vercel and set **Root Directory** to `zaeem`.
+2. Vercel auto-detects `zaeem/vercel.json` (`framework: vite`, `npm run build`, output `dist`, Node `22.x` via `.nvmrc`).
+3. *(Optional)* Set `VITE_SITE_URL` (e.g. `https://zaeem.example.com`) once the custom domain is attached; otherwise builds automatically use Vercel's `VERCEL_PROJECT_PRODUCTION_URL` / `VERCEL_URL` for `canonical`, `og:url`, `og:image`, `twitter:image`, JSON-LD, `sitemap.xml`, and `robots.txt`.
+
+> Note: A root `../vercel.json` + `../.vercelignore` are also provided if you deploy from the repository root without setting Root Directory.
+
+### Option B — Vercel CLI
+```bash
+cd zaeem
+vercel          # Preview deployment
+vercel --prod   # Production deployment
+```
+
+No server-side environment secrets are required.
