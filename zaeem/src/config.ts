@@ -5,8 +5,8 @@ export const WHATSAPP_NUMBER = '917508193993';
 export const WHATSAPP_CONFIRMED = true;
 export const WHATSAPP_DISPLAY = '+91 75081 93993';
 
-export const PHONE_E164 = '+917508000653';
-export const PHONE_DISPLAY = '+91 75080 00653';
+export const PHONE_E164 = '+919999153031';
+export const PHONE_DISPLAY = '+91 99991 53031';
 
 export const STORE_LOCATION = {
   area: 'Law Gate, Phagwara, Punjab',

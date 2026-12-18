@@ -1,5 +1,6 @@
 import { MessageCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { PHONE_DISPLAY } from '../config';
 import { stringsMl } from '../data/strings-ml';
 import { Button } from './Button';
 
@@ -53,7 +54,7 @@ export function Footer({ onOrderWhatsApp }: { onOrderWhatsApp: () => void }) {
         </nav>
 
         <p className="font-sans text-[11px] text-smoke/80">
-          Zaeem · Malabar Kitchen &amp; Grill · Law Gate, Phagwara · +91 75080 00653
+          Zaeem · Malabar Kitchen &amp; Grill · Law Gate, Phagwara · {PHONE_DISPLAY}
         </p>
       </div>
     </footer>
